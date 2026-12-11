@@ -7,6 +7,7 @@ declare(strict_types=1);
  * Plugin URI:        https://www.yard.nl/
  * Description:       Adds OpenWOB implementation
  * Version:           2.0.3
+ * Requires Plugins:  meta-box
  * Author:            Yard | Digital Agency
  * Author URI:        https://www.yard.nl/
  * License:           GPL-3.0

@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## Version 2.1.0
+
+- (chore): declare Meta Box in the `Requires Plugins` plugin header
+
 ## Version 2.0.3
 
 - (fic): extended cpt dependency check
