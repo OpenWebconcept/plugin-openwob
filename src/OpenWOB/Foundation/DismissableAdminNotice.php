@@ -90,7 +90,7 @@ class DismissableAdminNotice
      *
      * @return array|bool The timeout. False if expired.
      */
-    public function getAdminNoticeCache(string $id = null)
+    public function getAdminNoticeCache(?string $id = null)
     {
         if (! $id) {
             return false;
