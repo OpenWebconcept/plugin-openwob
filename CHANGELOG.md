@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## Version 2.1.1
+
+- (fix): resolve PHP 8.4 deprecations
+
 ## Version 2.1.0
 
 - (chore): declare Meta Box in the `Requires Plugins` plugin header
